@@ -23,7 +23,6 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Links
 
--   [Repository](https://github.com/EnricoElias/recipe-page)
 -   [Live Site](https://enricoelias.github.io/recipe-page/)
 
 ## My process
